@@ -1,0 +1,21 @@
+* {
+  text-align: center;
+}
+
+h1,
+h2 {
+  color: red;
+}
+
+@media (max-width: 768px) {
+  h1,
+  h2 {
+    color: blue;
+  }
+}
+@media (max-width: 600px) {
+  h1,
+  h2 {
+    color: chartreuse;
+  }
+}

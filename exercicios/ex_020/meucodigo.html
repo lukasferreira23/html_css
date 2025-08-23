@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>hover</title>
+    <style>
+      div > ul {
+        display: none;
+      }
+
+      div:hover > ul {
+        display: block;
+        background-color: blue;
+        color: aliceblue;
+      }
+      div {
+        background-color: chocolate;
+        width: 100px;
+        height: 90px;
+        text-align: center;
+      }
+
+      div:hover {
+        background-color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      pendências
+      <ul>
+        <li>Multa por velocidade</li>
+        <li>Multa por estacionamento</li>
+        <li>Multa por invelidez</li>
+        <li>Multa por fechar no trânsito</li>
+      </ul>
+    </div>
+  </body>
+</html>

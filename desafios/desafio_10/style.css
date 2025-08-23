@@ -1,0 +1,266 @@
+@charset "UTF-8";
+@font-face {
+  font-family: "droid";
+  src: url("fontes/idroid.otf") format(truetype);
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitcount+Prop+Single:wght@100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Playwrite+VN+Guides&display=swap");
+
+:root {
+  --cor0: #c5ebd6;
+  --cor1: #83e1ad;
+  --cor2: #3ddc84;
+  --cor3: #2fa866;
+  --cor4: #1a5c37;
+  --cor5: #063d1e;
+  --font1: Arial;
+
+  --fonte-padrao: Arial, Verdana, Helvetica, sans-serif;
+  --fonte-destaque: "Noto Serif", serif;
+  --fonte-android: "droid";
+}
+body.dark-mode {
+  --cor0: #1a1a1a;
+  --cor1: #3ddc84;
+  --cor2: #2fa866;
+  --cor3: #1a5c37;
+  --cor4: #83e1ad;
+  --cor5: #c5ebd6;
+  background-color: var(--cor0);
+  color: var(--cor4);
+}
+
+body.dark-mode p {
+  color: #f1f1f1;
+}
+
+body.dark-mode main {
+  background-color: #333;
+}
+
+body.dark-mode header {
+  background-image: linear-gradient(to bottom, var(--cor0) 26%, transparent);
+}
+
+body.dark-mode nav > a:hover {
+  background-color: var(--cor3);
+  color: var(--cor5);
+}
+
+body.dark-mode h1 {
+  color: var(--cor2);
+}
+
+body.dark-mode main h2 {
+  color: var(--cor3);
+  background-image: linear-gradient(to right, var(--cor5), transparent);
+}
+
+body.dark-mode #final {
+  background-color: #444;
+}
+
+body.dark-mode #final h3 {
+  background-color: #555;
+}
+
+body.dark-mode #final p,
+body.dark-mode #final li {
+  color: #f1f1f1;
+}
+
+body.dark-mode button#toggle-theme {
+  background-color: #2fa866;
+  color: #1a1a1a;
+}
+* {
+  background-attachment: fixed;
+  color: bisque;
+}
+
+body {
+  margin: 0;
+  background-color: var(--cor0);
+  font-family: var(--fonte-padrao);
+  background-color: var(--cor0);
+}
+
+a.externo::after {
+  content: "🔗";
+}
+
+/* Garante que a barra tenha uma cor diferente no modo escuro */
+body.dark-mode #progress-bar {
+  background-color: var(--cor4);
+}
+
+header {
+  background-image: linear-gradient(to bottom, var(--cor5) 26%, transparent);
+  font-family: var(--fonte-destaque);
+  text-align: center;
+}
+
+header h2 {
+  margin-bottom: 50px;
+}
+nav {
+  padding: 10px;
+  margin: 10px 10px 0 10px;
+  text-align: left;
+  box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.651);
+}
+a {
+  margin: 5px;
+  text-align: left;
+  font: normal bolder 1em sans-serif;
+  text-decoration: none;
+  padding: 5px;
+  border-radius: 10px;
+}
+nav > a {
+  transition-duration: 1s;
+}
+a:hover {
+  background-color: #6eb35d;
+  color: #043f0e;
+}
+
+h1 {
+  font-family: var(--fonte-destaque);
+  text-rendering: optimizeLegibility;
+  font-size: 3em;
+  margin: 0px;
+  padding: 20px;
+  color: var(--cor1);
+}
+
+header > h1 {
+  text-shadow: 5px 6px rgba(0, 0, 0, 0.521);
+}
+#primeiroh2 {
+  text-align: center;
+}
+main h2 {
+  color: #209b37;
+  background-image: linear-gradient(to right, var(--cor3), transparent);
+  font-family: var(--fonte-android);
+}
+h2,
+p {
+  padding: 20px;
+  text-align: justify;
+}
+
+main {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.658);
+  margin: 0 auto 0 auto;
+  background-color: white;
+  min-width: 300px;
+  max-width: 80em;
+  margin-bottom: 30px;
+  border-radius: 0 0 10px 10px;
+  text-align: center;
+}
+
+#segundo {
+  margin: 0 10px 10px 10px;
+  padding: 10px;
+}
+p {
+  font-size: 1.1em;
+  margin: 15px 0px;
+  padding: 15px;
+  color: black;
+  text-indent: 30px;
+  line-height: 1.3em;
+}
+main strong {
+  color: var(--cor4);
+  background-color: var(--cor2);
+}
+#bugdroid {
+  margin: auto;
+  display: block;
+}
+
+.video {
+  background-color: var(--cor5);
+  padding: 20px;
+  margin: 0 -2px 30px 0;
+  padding-bottom: 56.5%;
+  position: relative;
+}
+
+div.video > iframe {
+  width: 90%;
+  position: absolute;
+  left: 5%;
+  top: 5%;
+  height: 90%;
+}
+#final {
+  background-color: #235238;
+  width: 80%;
+  margin: auto;
+  border-radius: 4px;
+}
+
+#esquerda {
+  text-align: right;
+}
+#final {
+  background-color: var(--cor1);
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.548);
+}
+section > h3 {
+  background-color: var(--cor5);
+  color: whitesmoke;
+  margin: -10px -10px 0px -10px;
+  border-radius: 10px 10px 0px 0px;
+  padding: 3px;
+}
+section > ul {
+  list-style-position: inside;
+  columns: 2;
+  list-style-type: "🗸";
+}
+
+li {
+  color: black;
+}
+footer {
+  background-color: var(--cor5);
+
+  color: white;
+  padding: 5px;
+  font-size: 0.8em;
+}
+
+footer > p {
+  margin: 0;
+  text-align: center;
+}
+footer a {
+  text-decoration: none;
+  color: white;
+}
+footer a:hover {
+  text-decoration: underline;
+  color: var(--cor5);
+  transition: 1s;
+}
+
+/* Adicione este código ao seu CSS */
+.sticky {
+  position: fixed; /* Fixa o elemento na tela */
+  top: 0; /* Alinha o topo do elemento com o topo da janela */
+  width: 100%; /* Garante que o menu ocupe toda a largura */
+  background-color: var(
+    --cor5
+  ); /* Opcional: Adiciona uma cor de fundo para destaque */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Opcional: Adiciona uma sombra para um efeito 3D */
+  z-index: 1000; /* Garante que o menu fique acima de outros elementos */
+}
+/* Definições de cores para o modo escuro */

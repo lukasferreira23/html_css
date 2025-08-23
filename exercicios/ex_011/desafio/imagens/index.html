@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Imagens Flexiveis</title>
+  </head>
+  <body>
+    <h1>Imagens totalmente flexiveis</h1>
+    <p>
+      Aqui você pode abrir as imagens em diferentes tipos de aparelhos sem
+      dificuldades tecnicas.
+    </p>
+    <picture>
+      <source
+        media="(max-width:1030px )"
+        srcset="lucasP.jpg"
+        type="image/jpg"
+      />
+      <source
+        media="(max-width:1230px )"
+        srcset="lucasM.jpg"
+        type="image/jpg"
+      />
+      <img src="lucasG.jpg" alt="Imagem Flexivel" />
+    </picture>
+
+    <audio src=""></audio>
+  </body>
+</html>

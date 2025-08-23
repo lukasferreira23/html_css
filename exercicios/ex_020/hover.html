@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exeplo de hover</title>
+    <style>
+      body {
+        font-family: "Courier New", Courier, monospace;
+      }
+      #primeiro > p {
+        display: none;
+      }
+
+      #primeiro:hover > p {
+        display: block;
+        background-color: red;
+        color: azure;
+      }
+      #primeiro:hover {
+        color: red;
+      }
+
+      #segundo > p {
+        display: none;
+      }
+
+      #segundo:hover > p{
+        display: block;
+        background-color: blue;
+        color: beige;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Exemplo da ultilização do hover</h1>
+    <p>Passe o mouse sobre o texto abaixo</p>
+    <div id="primeiro">
+      Passe o mouse aqui!
+      <p>texto escondido</p>
+    </div>
+    <p>Fim do Exemplo</p>
+    <div id="segundo">
+      passe o mouse aqui
+      <p>texto escondido</p>
+    </div>
+  </body>
+</html>

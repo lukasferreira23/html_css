@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Imagens</title>
+  </head>
+  <body>
+    <h1>Imagem dinamica</h1>
+    <p>
+      Tente abrir este site site em diferentes dispositivos ou simplesmente
+      aumente e diminua o tamanho do seu navegador.
+    </p>
+
+    <picture>
+      <source
+        media="(max-width: 750px)"
+        srcset="imagens/imagemP.png"
+        type="image/png"
+      />
+      <source
+        media="(max-width: 1050px)"
+        srcset="imagens/imagemM.png"
+        type="image/png"
+      />
+
+      <img src="imagens/imagemG.png" alt="Imagem flexivel" />
+    </picture>
+
+    <audio preload="metadata" controls loop>
+      <!-- Tipos de audio que posso colocar no meu site é bom ter pelo menos o MP3 e o OGG o wav não precisa é um formato muito grande. -->
+      <source
+        src="midia/A Walk Into Space - Topher Mohr and Alex Elena.mp3"
+        type="audio/mpeg"
+      />
+      <source
+        src="midia/A Walk Into Space - Topher Mohr and Alex Elena.ogg"
+        type="audio/ogg"
+      />
+      <source src="midia/A Walk Into Space - Topher Mohr and Alex Elena.wav" type="audio/wav">
+      <p>
+        infelizmente o seu navegador não consegue reproduzir áclass="a"><a
+          href="midia/A Walk Into Space - Topher Mohr and Alex Elena.mp3"
+          >Clique aqui para baixar o áudio</a
+        >
+      </p>
+    </audio>
+  </body>
+</html>
